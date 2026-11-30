@@ -1,0 +1,27 @@
+{
+  "version-name": "2.0.0",
+  "version-code": 2,
+  "app-distribution-type": "os_integration",
+  "uuid": "5027b99e-5f9e-465d-9508-a9e0134ffe18",
+  "validity": {
+    "not-before": 1795881600,
+    "not-after": 2110723200
+  },
+  "type": "release",
+  "bundle-info": {
+    "developer-id": "OpenHarmony",
+    "distribution-certificate": "-----BEGIN CERTIFICATE-----\nMIICNDCCAbmgAwIBAgIJAOfMOWS+4QByMAoGCCqGSM49BAMDMGMxCzAJBgNVBAYT\nAkNOMRQwEgYDVQQKEwtPcGVuSGFybW9ueTEZMBcGA1UECxMQT3Blbkhhcm1vbnkg\nVGVhbTEjMCEGA1UEAxMaT3Blbkhhcm1vbnkgQXBwbGljYXRpb24gQ0EwHhcNMjYx\nMTIzMDU0MDM2WhcNMzYxMTIwMDU0MDM2WjBKMRUwEwYDVQQDDAxpZGVfZGVtb19h\ncHAxDTALBgNVBAsTBFVuaXQxFTATBgNVBAoTDE9yZ2FuaXphdGlvbjELMAkGA1UE\nBhMCQ04wdjAQBgcqhkjOPQIBBgUrgQQAIgNiAASMEu36haU87BsAEibWQwk+eUce\nDK7kQ3zgKz+YPlocihzgAxW3XzNIO0Zk9licDwF//Cz5bTv/ShwZDspJzHnq/qyk\nt0bs0bLNncqIDTuWXAmRttP7fQzS8tHdoYWJU/GjUjBQMB0GA1UdDgQWBBTl5+UG\nsnfQYaWdKqePEsIsUk/SbTAOBgNVHQ8BAf8EBAMCB4AwHwYDVR0jBBgwFoAU24a3\nIhbVC6FLt90le7nxBX2iLUcwCgYIKoZIzj0EAwMDaQAwZgIxAKAsoEQoJ/qBTrk6\nMQlT8O6UyOQRsEiNpjWWGdVjI9dz4bB0C12nILjBrQVyW1aDpAIxANLn/5yuZXd4\nlxtNz5BsplUPjeVhywx93ymbb+ocD/OhFwbzfJRVj+JvrvhsEngb4w==\n-----END CERTIFICATE-----\n",
+    "bundle-name": "com.positive2007.cppide",
+    "apl": "normal",
+    "app-feature": "hos_normal_app"
+  },
+  "acls": {
+    "allowed-acls": [
+      ""
+    ]
+  },
+  "permissions": {
+    "restricted-permissions": []
+  },
+  "issuer": "pki_internal"
+}
