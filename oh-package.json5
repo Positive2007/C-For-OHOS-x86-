@@ -1,0 +1,10 @@
+{
+  "modelVersion": "26.0.0",
+  "name": "com.positive2007.cppide",
+  "version": "1.0.0",
+  "description": "Offline C language learning IDE for KaihongOS x86 - built-in interpreter",
+  "main": "",
+  "author": "",
+  "license": "Apache-2.0",
+  "dependencies": {}
+}
