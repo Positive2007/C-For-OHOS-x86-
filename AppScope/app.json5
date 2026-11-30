@@ -1,0 +1,10 @@
+{
+  "app": {
+    "bundleName": "com.positive2007.cppide",
+    "vendor": "positive2007",
+    "versionCode": 1000006,
+    "versionName": "1.2.0",
+    "icon": "$media:app_icon",
+    "label": "$string:app_name"
+  }
+}
