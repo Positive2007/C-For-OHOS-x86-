@@ -1,0 +1,16 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "KaihongCpp C language learning module"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "C language learning IDE"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "小熊猫C++"
+    }
+  ]
+}
